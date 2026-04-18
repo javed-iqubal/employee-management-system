@@ -1,4 +1,4 @@
-# <b> Employee Management System
+# <b> Golang Employee Management System
 ## CLI Menu Based Application
 1. Add 
 2. List 
